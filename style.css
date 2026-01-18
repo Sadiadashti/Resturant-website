@@ -1,0 +1,179 @@
+body{
+    background-color: lavenderblush;
+    min-height: 180vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+ul{
+    list-style: none;
+    display: flex;
+    text-align: center;
+}
+li{
+    font-size: 20px;
+    font-family: 'Poppins',sans-serif;
+}
+.logo{
+    font-size: 40px;
+    font-family: 'Poppins',sans-serif;
+    font-weight: bolder;
+    color: tomato;
+}
+.login{
+    font-size: 40px;
+    font-family: 'Poppins',sans-serif;
+    margin-left: 350px;
+    margin-bottom: -20px;
+    background-color:lavenderblush;
+    color:tomato;
+    text-align: center;
+}
+button{
+    background-color: white;
+    color: tomato;
+    border: 1px tomato solid;
+    border-radius: 40px;
+    font-size: 20px;
+    padding: 10px;
+}
+.home{
+    text-align: center;
+    margin-left: 330px;
+    margin-top: 20px;
+    font-size: 30px;
+    gap: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.head{
+    margin-top: -30px;
+}
+.h1{
+    font-size: 80px;
+    color: black;
+    margin-top: 130px;
+    font-family: 'Poppins',sans-serif;
+    margin-left: 50px;
+}
+span{
+    color:tomato ;
+    font-size: 80px;
+    margin-top: 130px;
+}
+.red{
+    color: tomato;
+    text-decoration: underline tomato;
+}
+.para{
+    font-size: 20px;
+    font-family: 'Poppins',sans-serif;
+    margin-left: 60px;
+    margin-top: -250px;
+}
+.btn{
+    margin-left: 50px;
+    color: white;
+    background-color: tomato;
+    cursor: pointer;
+}
+.butn{
+    color: tomato;
+    border: 2px white solid;
+    background-color: white;
+}
+.pizza{
+    margin-left: 700px;
+    width: 500px;
+    margin-top: -290px;
+    transition: background-image 8s ,width 3s ,height 5s , border 6s , transform 3s ;
+    transform: rotate(360deg);
+}
+
+.pizza{
+  width: 500px;
+  border-radius: 50%;
+  animation-name: float ;
+  animation-duration: 6s;
+}
+@keyframes float{
+    0% {
+        background-color:lavenderblush;
+        top: 0px;
+        left: 0px;
+    }
+    25%{
+        background-color:lavenderblush;
+        top: 0px;
+        left: 1200px;
+        rotate: 720deg;
+    }
+    50%{
+        background-color:lavenderblush;
+        left: 1200px;
+        top: 400px;
+    }
+}
+h2{
+    font-size: 30px;
+    margin-left: 50px;
+    margin-top: 200px;
+}
+.dish{
+    background-color: white;
+    border-radius :20px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 10px;
+    border:3px black solid;
+    font-size: 20px;
+}
+.Menu{
+    height: 100px;
+    width: 400px;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    align-items:center ;
+    gap: 10px;
+}
+.price{
+    color: tomato;
+    margin-left: -30px;
+    margin-top: -20px;
+    font-size: 20px;
+}
+.burger{
+    width: 230px;
+}
+.span{
+    margin-left: -50px;
+    margin-top: -10px;
+}
+.one{
+    margin-left: 100px;
+}
+.two{
+    margin-left: 650px;
+    margin-top: -350px;
+}
+.three{
+    margin-left: 1200px;
+    margin-top: -380px;
+}
+.wrap{
+    width: 230px;
+}
+.macron{
+    width: 200px;
+}
+.four{
+    margin-left: 1750px;
+    margin-top: -400px;
+}
+.fries{
+    width: 200px;
+}
+header{
+    text-align: center;
+    /* margin-left:500px ; */
+}
